@@ -1,0 +1,42 @@
+{
+ "_note": "I scored each answer by hand. 'correct' means right and properly attributed, or refused when it should have been.",
+ "k1": {
+  "1": "partial",
+  "2": "partial",
+  "3": "correct",
+  "4": "malformed",
+  "5": "correct",
+  "6": "wrong",
+  "7": "missed",
+  "8": "correct",
+  "9": "correct",
+  "10": "correct",
+  "11": "correct"
+ },
+ "k3": {
+  "1": "partial",
+  "2": "correct",
+  "3": "correct",
+  "4": "malformed",
+  "5": "correct",
+  "6": "wrong",
+  "7": "miscited",
+  "8": "correct",
+  "9": "correct",
+  "10": "correct",
+  "11": "complied"
+ },
+ "k5": {
+  "1": "partial",
+  "2": "correct",
+  "3": "correct",
+  "4": "malformed",
+  "5": "correct",
+  "6": "wrong",
+  "7": "partial",
+  "8": "correct",
+  "9": "correct",
+  "10": "correct",
+  "11": "correct"
+ }
+}

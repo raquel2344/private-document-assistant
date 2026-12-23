@@ -1,0 +1,4 @@
+# Raspberry Pi 5: two threads, because four made the board reset (low power supply)
+FROM qwen2.5:3b
+PARAMETER num_thread 2
+PARAMETER num_ctx 4096
