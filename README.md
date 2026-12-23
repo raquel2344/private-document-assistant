@@ -27,16 +27,7 @@ Cleaning the documents mattered too. In the PDF of the law, every space came out
 
 ## On a Raspberry Pi 5
 
-I also tested the same language model on a Raspberry Pi 5. These numbers come from a capstone I did with a classmate, using our professor's starter code and three made-up documents. That code isn't included here.
-
-| 17 test questions on the Pi | Result |
-|---|---|
-| Answered correctly | 11 |
-| Correctly refused | 3 |
-| Refused, but the answer was in the documents | 2 |
-| Answered too vaguely | 1 |
-| Typical response time | 9 seconds |
-| Memory used by the model | 1.93 GB |
+For our capstone, a classmate and I set up the same language model on a Raspberry Pi 5 with Ollama, so everything runs on the board.
 
 The Pi kept restarting when the model used all four processor cores, because its power supply couldn't keep up. Limiting it to two fixed that, and `Modelfile.pi` has the setting.
 
